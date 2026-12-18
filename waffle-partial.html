@@ -1,0 +1,202 @@
+<!-- Copyright (C) Microsoft Corporation. All rights reserved. -->
+
+<style>
+#waffle-popover {
+  padding: var(--smtc-padding-content-align-outdent-icon-on-subtle, var(--spacingVerticalMNudge));
+}
+
+#app-heading {
+  font-size: 14px;
+  font-family: SegoeUI-SemiBold-final, "Segoe UI Semibold", sans-serif;
+  display: inline-block;
+  margin: 5px 0 20px 8px;
+}
+
+#app-list {
+  display: grid;
+  grid-column-gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+  margin-block-end: 20px;
+}
+
+.app-item {
+  display: flex;
+  align-items: center;
+}
+
+.app-link {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  text-decoration: none;
+  line-height: 38px;
+  font-size: 12px;
+  cursor: pointer;
+  color: var(--neutral-foreground-rest);
+  padding: 0 10px;
+
+  &:hover {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 16px 0px;
+    background-color: var(--neutral-fill-rest);
+  }
+}
+
+.app-item img {
+  margin-inline-end: 10px;
+}
+
+.all-apps-link {
+  color: var(--accent-foreground-rest);
+  fill: var(--accent-foreground-rest);
+  margin-inline-start: 5px;
+  margin-inline-end: 0px;
+  position: relative;
+  display: inline-flex;
+  margin-block-end: 10px;
+  font-size: 12px;
+  margin-block-start: 1px;
+  text-decoration: none;
+  display: inline-flex;
+  &:hover {
+    text-decoration: underline;
+  }
+  > svg {
+    margin-inline-start: 12px;
+  }
+}
+</style>
+
+<div id="waffle-popover">
+  <h2 id="app-heading">Apps</h2>
+  <div id="app-list">
+    <div class="app-item">
+      <a class="app-link" href="https://outlook.office.com" aria-label="Go to Outlook">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/Outlook_24x.svg"
+          alt="Outlook icon"
+        >
+        <span class="content">
+          Outlook
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://www.microsoft365.com/launch/onedrive" aria-label="Go to OneDrive">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/OneDrive_24x.svg"
+          alt="OneDrive icon"
+        >
+        <span class="content">
+          OneDrive
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://www.microsoft365.com/launch/word" aria-label="Go to Word">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/Word_24x.svg"
+          alt="Word icon"
+        >
+        <span class="content">
+          Word
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://www.microsoft365.com/launch/excel" aria-label="Go to Excel">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/Excel_24x.svg"
+          alt="Excel icon"
+        >
+        <span class="content">
+          Excel
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://www.microsoft365.com/launch/powerpoint" aria-label="Go to PowerPoint">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/PowerPoint_24x.svg"
+          alt="PowerPoint icon"
+        >
+        <span class="content">
+          PowerPoint
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://www.microsoft365.com/launch/onenote" aria-label="Go to OneNote">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/OneNote_24x.svg"
+          alt="OneNote icon"
+        >
+        <span class="content">
+          OneNote
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://www.microsoft365.com/launch/sharepoint" aria-label="Go to SharePoint">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/SharePoint_24x.svg"
+          alt="SharePoint icon"
+        >
+        <span class="content">
+          SharePoint
+        </span>
+      </a>
+    </div>
+    <div class="app-item">
+      <a class="app-link" href="https://teams.microsoft.com/" aria-label="Go to Teams">
+        <img
+          viewbox="0 0 22 22"
+          width="22px"
+          height="22px"
+          src="https://assets.msn.com/staticsb/statics/latest/icons/office-icons/Teams_24x.svg"
+          alt="Teams icon"
+        >
+        <span class="content">
+          Teams
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <a class="all-apps-link" href="https://www.office.com/apps?home=1" aria-label="Go to All Apps">
+    All Apps
+    <svg
+      aria-hidden="true"
+      width="14"
+      height="13"
+      class="arrow-icon"
+      viewBox="0 0 14 13"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M7.54848 0L14 6.5L7.54848 13L6.93144 12.3783L12.3271 6.94208H0V6.05792H12.3271L6.93144 0.621679L7.54848 0Z"
+      >
+      </path>
+    </svg>
+  </a>
+</div>

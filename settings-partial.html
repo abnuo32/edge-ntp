@@ -1,0 +1,146 @@
+<!-- Copyright (C) Microsoft Corporation. All rights reserved. -->
+
+<style>
+.icon-assets {
+  display: none;
+}
+
+settings-popover {
+  width: 312px;
+  display: block;
+  padding: var(--smtc-padding-content-align-outdent-icon-on-subtle, var(--spacingVerticalMNudge));
+}
+
+.settings-heading {
+  font-size: 16px;
+  font-family: SegoeUI-SemiBold-final, "Segoe UI Semibold", sans-serif;
+  margin: 5px 0 20px 0;
+}
+
+.settings-section-title {
+  font-size: 14px;
+  font-family: SegoeUI-SemiBold-final, "Segoe UI Semibold", sans-serif;
+}
+
+select,
+::picker(select) {
+  appearance: base-select;
+  font: -webkit-small-control;
+}
+
+select {
+  width: 100%;
+  height: 32px;
+  border-radius: var(--smtc-corner-ctrl-rest, var(--borderRadiusMedium));
+  border-color: var(--smtc-stroke-ctrl-on-outline-hover, var(--colorNeutralStroke1Hover));
+  justify-content: flex-start;
+  padding-inline-start: var(--smtc-padding-content-x-small, var(--spacingHorizontalS));
+  padding-inline-end: var(--smtc-padding-content-x-small, var(--spacingHorizontalS));
+  line-height: var(--smtc-text-global-body3-line-height, var(--lineHeightBase300));
+  font-size: var(--smtc-text-global-body3-font-size, var(--fontSizeBase300));
+
+  &::picker-icon {
+    display: none;
+  }
+
+  &:hover {
+    background-color: var(--smtc-background-ctrl-neutral-hover, var(--colorNeutralBackground1Hover));
+  }
+
+  button {
+    display: flex;
+    width: 100%;
+    justify-content: start;
+    border: none;
+    background-color: transparent;
+
+    selectedcontent {
+      flex: 1;
+    }
+  }
+
+  option {
+    padding: 6px var(--smtc-padding-content-x-large, var(--spacingHorizontalXXL));
+    line-height: var(--smtc-text-global-body3-line-height, var(--lineHeightBase300));
+    font-size: var(--smtc-text-global-body3-font-size, var(--fontSizeBase300));
+    box-sizing: border-box;
+
+    &:hover {
+      background-color: var(--smtc-background-ctrl-neutral-hover, var(--colorNeutralBackground1Hover));
+    }
+
+    &::checkmark {
+      content: "";
+      display: block;
+      width: 1rem;
+      height: 1rem;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cstyle%3E:root %7Bcolor-scheme: light dark;%7D%3C/style%3E%3Cpath fill='CanvasText' d='M7.03 13.9 3.56 10a.75.75 0 0 0-1.12 1l4 4.5c.29.32.79.34 1.09.03l10.5-10.5a.75.75 0 0 0-1.06-1.06l-9.94 9.94Z'/%3E%3C/svg%3E");
+      position: absolute;
+      inset-inline-start: 0.75rem;
+    }
+  }
+}
+
+::picker(select) {
+  border: 1px solid transparent;
+  color: var(--smtc-foreground-ctrl-neutral-primary-rest, var(--colorNeutralForeground1));
+  padding: 0;
+  box-shadow: var(--smtc-shadow-layer, var(--shadow2));
+  background-color: var(--smtc-background-ctrl-neutral-rest, var(--colorNeutralBackground1));
+  padding: var(--smtc-padding-content-xx-small, var(--spacingVerticalXS));
+  box-shadow: var(--smtc-shadow-layer, var(--shadow2));
+  border-radius: var(--smtc-corner-ctrl-rest, var(--borderRadiusMedium));
+}
+</style>
+
+<svg class="icon-assets">
+  <defs>
+    <symbol
+      id="edge-arrow-down"
+      fill="currentColor"
+      aria-hidden="true"
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+    >
+      <path
+        d="M15.85 7.65a.5.5 0 0 1 0 .7l-5.46 5.49a.55.55 0 0 1-.78 0L4.15 8.35a.5.5 0 1 1 .7-.7L10 12.8l5.15-5.16a.5.5 0 0 1 .7 0"
+        fill="currentColor"
+      >
+      </path>
+    </symbol>
+  </defs>
+</svg>
+
+<settings-popover>
+  <h2 class="settings-heading">Settings</h2>
+  <h3 class="settings-section-title" id="dropdown-layout">
+    Layout
+  </h3>
+  <select id="settings-layout" aria-labelledby="dropdown-layout">
+    <button aria-labelledby="dropdown-layout">
+      <selectedcontent></selectedcontent>
+      <svg width="20" height="20">
+        <use href="#edge-arrow-down"></use>
+      </svg>
+    </button>
+    <option value="focused">Focused</option>
+    <option value="inspirational">
+      Inspirational
+    </option>
+  </select>
+  <h3 class="settings-section-title" id="dropdown-quicklinks">
+    Quick links
+  </h3>
+  <select id="settings-quicklinks" aria-labelledby="dropdown-quicklinks">
+    <button aria-labelledby="dropdown-quicklinks">
+      <selectedcontent></selectedcontent>
+      <svg width="20" height="20">
+        <use href="#edge-arrow-down"></use>
+      </svg>
+    </button>
+    <option value="0">Off</option>
+    <option value="1">1 row</option>
+    <option value="2">2 rows</option>
+  </select>
+</settings-popover>

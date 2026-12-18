@@ -1,0 +1,9 @@
+{
+  "name": "Edge New Tab",
+  "description": "Edge new tab page for all browsers",
+  "version": "1.0",
+  "manifest_version": 3,
+  "chrome_url_overrides": {
+    "newtab": "local-ntp.html"
+  }
+}
